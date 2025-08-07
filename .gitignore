@@ -1,9 +1,45 @@
-.benchmarks
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python (if any)
+.benchmarks
 .venv
-.vscode
 __pycache__
-.gitattributes
 .pytest_cache
 .coverage
 .mypy_cache
@@ -12,4 +48,6 @@ dist/
 src/json_repair.egg-info/
 htmlcov/
 .ruff_cache
-target/
+
+# Other
+.gitattributes
