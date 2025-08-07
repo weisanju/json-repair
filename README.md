@@ -2,6 +2,33 @@
 
 这是Python版本json-repair的Java实现，提供了修复无效JSON字符串的功能。
 
+**注意**: 这是一个独立的Java项目仓库，与父目录的Python版本完全分离。
+
+## 项目结构
+
+```
+json_repair_java/
+├── src/
+│   ├── main/java/com/weisanju/jsonrepair/
+│   │   ├── JsonRepair.java          # 主API类
+│   │   ├── JSONParser.java          # JSON解析器
+│   │   ├── JsonContext.java         # 上下文管理
+│   │   ├── ParseArray.java          # 数组解析
+│   │   ├── ParseObject.java         # 对象解析
+│   │   ├── ParseString.java         # 字符串解析
+│   │   ├── ParseNumber.java         # 数字解析
+│   │   ├── ParseBooleanOrNull.java  # 布尔值和null解析
+│   │   ├── ParseComment.java        # 注释解析
+│   │   ├── ObjectComparer.java      # 对象比较器
+│   │   ├── StringFileWrapper.java   # 文件包装器
+│   │   └── Constants.java           # 常量定义
+│   └── test/java/com/weisanju/jsonrepair/
+│       └── JsonRepairTest.java      # 测试类
+├── pom.xml                          # Maven配置
+├── .gitignore                       # Git忽略文件
+└── README.md                        # 项目说明
+```
+
 ## 功能特性
 
 - 修复缺少引号的JSON键
