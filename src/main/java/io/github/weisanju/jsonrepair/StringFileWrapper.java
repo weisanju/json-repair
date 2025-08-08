@@ -1,4 +1,4 @@
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 import java.io.BufferedReader;
 import java.io.IOException;

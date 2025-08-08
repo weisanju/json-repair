@@ -1,4 +1,4 @@
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 /**
  * 布尔值和null解析器类

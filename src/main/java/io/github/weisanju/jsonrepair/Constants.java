@@ -1,4 +1,4 @@
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 import java.util.Arrays;
 import java.util.List;

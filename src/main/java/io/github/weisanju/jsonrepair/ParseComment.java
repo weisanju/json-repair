@@ -1,4 +1,4 @@
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 /**
  * 注释解析器类

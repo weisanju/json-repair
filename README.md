@@ -38,12 +38,14 @@ implementation 'com.weisanju:json-repair-java:0.0.1'
 ### 基本用法
 
 ```java
-import com.weisanju.jsonrepair.JsonRepair;
+import io.github.weisanju.jsonrepair.JsonRepair;
 
 // 修复JSON字符串
 String invalidJson = "{name: \"John\", age: 30}";
         String repairedJson = JsonRepair.repairJson(invalidJson);
-System.out.println(repairedJson);
+System.out.
+
+        println(repairedJson);
 // 输出: {"name":"John","age":30}
 ```
 
@@ -120,7 +122,7 @@ mvn compile
 mvn test
 
 # 运行示例
-mvn exec:java -Dexec.mainClass="com.weisanju.jsonrepair.JsonRepairTest"
+mvn exec:java -Dexec.mainClass="io.github.weisanju.jsonrepair.JsonRepairTest"
 ```
 
 ## 许可证

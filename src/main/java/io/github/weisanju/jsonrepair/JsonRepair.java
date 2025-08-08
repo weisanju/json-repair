@@ -22,7 +22,7 @@
  * SOFTWARE.
  */
 
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;

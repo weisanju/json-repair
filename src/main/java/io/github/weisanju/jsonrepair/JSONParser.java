@@ -22,7 +22,7 @@
  * SOFTWARE.
  */
 
-package com.weisanju.jsonrepair;
+package io.github.weisanju.jsonrepair;
 
 import java.io.Reader;
 import java.util.ArrayList;
